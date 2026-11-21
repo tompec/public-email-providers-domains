@@ -27001,6 +27001,29 @@
         ]
     },
     {
+        "name": "SwishEmail",
+        "country": "US",
+        "domain": "swish.email",
+        "parentDomain": "swishworldgroup.com",
+        "description": "Free email service with 25 GB of storage, operated by Swish World Group Inc.",
+        "free": true,
+        "verification": {
+            "sms": false,
+            "secondaryEmail": false
+        },
+        "domains": [
+            {
+                "domain": "swish.email",
+                "mxRecords": [
+                    {
+                        "priority": "10",
+                        "hostname": "amalia.mx.swishhost.net"
+                    }
+                ]
+            }
+        ]
+    },
+    {
         "name": "Swisscom",
         "country": "CH",
         "description": "Swisscom AG is a major telecommunications provider in Switzerland.",
